@@ -159,7 +159,12 @@ const awards = [
  ["2025, 2026","Letters of Appreciation (Korean Students Mentorship; Career Advising)","Korean Residents Association Hong Kong"]
 ];
 const news = [
- {d:"Oct 2026",k:"Event",isNew:true,
+ {d:"Nov 2026",k:"Event",isNew:true,
+  x:"Chaired two sessions at the 2026 KSMS International Conference, held at Samsung Hall, Yonsei University, on 21 November 2026. This year's theme was “Reshaping Marketing: Bridging Humanity and AI for a Sustainable Future.”<br><br><b>Session 1.5 | Generative AI and the Future of Marketing Competence: Consumers, Practitioners, and the Classroom</b><br>Co-chaired with Dr. Min Jung Cho (The Hong Kong Polytechnic University). Five papers covered AI-generated fashion narratives, AI involvement in healthcare service failures, virtual versus human influencers, agentic AI in luxury brand experiences, and MUSINSA's entry into the Chinese market.<br><br><b>Session 2.6 | 2026 KNU–KSMS Joint Symposium II: AI and Business Innovation</b><br>Researchers from Kyungpook National University presented five studies on generative AI and marketer creativity, live-streaming commerce, geospatial indicators for market area screening, human–AI collaboration, and supervisor AI shaming.<br><br>Many thanks to all the presenters and to Dr. Cho for co-chairing Session 1.5.",
+  short:"Session Chair, Sessions 1.5 and 2.6, 2026 KSMS International Conference, Yonsei University.",
+  pics:[["images/news-ksms2026-s15.jpg","Chairing Session 1.5, 2026 KSMS International Conference"],
+        ["images/news-ksms2026-s26.jpg","Chairing Session 2.6, KNU–KSMS Joint Symposium II"]]},
+ {d:"Oct 2026",k:"Event",
   x:"Served as Chair of the Jury for the <i>Asia Fashion &amp; Culture Student Film Competition</i> at the 2026 Glocal Conference on Asia Fashion &amp; Culture Management: Connecting Asia via Digital Silk Road, hosted by the School of Fashion and Textiles, The Hong Kong Polytechnic University, on 30–31 October 2026.",
   short:"Chair of the Jury, Asia Fashion &amp; Culture Student Film Competition, 2026 Glocal Conference on Asia Fashion &amp; Culture Management, PolyU.",
   imgs:[["images/news-glocal-poster.jpg","Film competition poster: 31 October 2026, ST602 (4D Theater), PolyU"],
