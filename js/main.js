@@ -4,6 +4,7 @@ const boldMe = a => a.replace(/Bae, J\.([*†]?)/g,'<b>Bae, J.$1</b>');
 function pubHTML(p){
   return `<div class="pub"><span class="a">${boldMe(p.a)}</span><span class="t">${p.t}</span>
   <span class="j"><i>${p.j}</i>${p.v?`, ${p.v}`:""}.</span>
+  ${p.m?`<span class="metric">(${p.m})</span>`:""}
   ${(p.doi||p.pdf)?`<div class="acts">${p.doi?`<a href="https://doi.org/${p.doi}" target="_blank" rel="noopener">DOI</a>`:""}${p.pdf?`<a href="${p.pdf}" target="_blank" rel="noopener">PDF</a>`:""}</div>`:""}</div>`;
 }
 function pubBlock(list,fn=pubHTML){
