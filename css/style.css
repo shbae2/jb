@@ -260,3 +260,6 @@
 .degree{margin-top:18px;padding-left:14px;border-left:2px solid var(--green)}
 .degree .deg-label{display:block;font-family:var(--serif);font-size:20px;color:var(--name);line-height:1.25}
 .degree .deg-where{display:block;font-size:13.5px;color:var(--muted);margin-top:3px;letter-spacing:.2px}
+
+.pic-row+.pic-row{margin-top:10px}
+.zoom.one img[src*="zoom"]{object-fit:contain;background:#26332F}

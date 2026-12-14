@@ -62,6 +62,7 @@ const wip = [
  {t:"Trade-off discomfort between sustainability and excellence on attitude toward luxury brands",a:"Jiang, Q., Bae, J.*, & Kim, K. H.",s:"In progress",g:"progress"}
 ];
 const conf = [
+ ["2026","Bae, J., Cho, M. J., Bae, S. H., Oh, S., Moon, H., & Seo, Y.","Does lowering the language barrier take K-pop farther? An exploratory analysis of full translation and partial hybridization","Korean Association of Glocal Culture Studies Conference (online)"],
  ["2026","Zhang, Q., Zhang, Q., Deng, Y., & Bae, J.","When AI authenticates culture: Generative AI disclosure and brand authenticity in the Guochao fashion movement","Global Fashion Management Conference, Madrid"],
  ["2026","Bae, J., & Cho, M. J.","Using mental time travel to promote ethical AI use in higher education","International Conference on GenAI and Pedagogical Innovations in Higher Education"],
  ["2025","Bae, J.","Applied AI in lecture material design: From content to engagement","KSMS International Conference"],
@@ -136,6 +137,7 @@ const courses = [
  {i:"Jeonju University, Korea",y:"2016 – 2019",c:["Consumer Behavior","Marketing Communication","Brand Management"]}
 ];
 const awards = [
+ ["2026","Excellence Award (2 teams), National Undergraduate Research Presentation, as Faculty Advisor","Korean Association of Glocal Culture Studies",[["images/award-kagcs2026-cu.jpg","Excellence Award certificate: “Bringing the Korean Convenience Store to Tashkent: A Master Franchise Entry Strategy for CU in Uzbekistan”"],["images/award-kagcs2026-daiso.jpg","Excellence Award certificate: “Keeping the Low-Price Promise in a Doubly Landlocked Market: Daiso\u2019s Entry Strategy for Uzbekistan”"]]],
  ["2026","Best Conference Paper Award (Excellence)","Global Fashion Management Conference, Madrid · GAMMA",[["images/award-gfmc2026.jpg","Receiving the Best Conference Paper Award (Excellence), 2026 Global Fashion Management Conference, Madrid"]]],
  ["2025","ANTEPRIMA Best Research Award in Branding","Global Marketing Conference, Hong Kong · GAMMA",[["images/award-gmc2025.jpg","ANTEPRIMA Best Research Award in Branding, 2025 Global Marketing Conference at Hong Kong"],["images/award-gmc2025-group.jpg","Award recipients at the 2025 Global Marketing Conference, Grand Hyatt Hong Kong, 24–27 July 2025"]]],
  ["2025","Best Track Paper Award","KSMS International Conference · Korean Scholars of Marketing Science",[["images/award-ksms2025.jpg","Best Track Paper Award, 2025 KSMS International Conference"]]],
@@ -159,7 +161,12 @@ const awards = [
  ["2025, 2026","Letters of Appreciation (Korean Students Mentorship; Career Advising)","Korean Residents Association Hong Kong"]
 ];
 const news = [
- {d:"Nov 2026",k:"Event",isNew:true,
+ {d:"Dec 2026",k:"Award",isNew:true,
+  x:"Presented a paper and advised two student teams at the 2026 Korean Association of Glocal Culture Studies Conference (online, 5 December 2026). Both Sunmoon University teams received the Excellence Award in the National Undergraduate Research Presentation.<br><br><b>Paper presentation (Session 1)</b><br><i>Does lowering the language barrier take K-pop farther? An exploratory analysis of full translation and partial hybridization</i><br>Bae, J., Cho, M. J., Bae, S. H., Oh, S., Moon, H., & Seo, Y.<br><br><b>Excellence Award, faculty advisor</b><br>• <i>Bringing the Korean Convenience Store to Tashkent: A Master Franchise Entry Strategy for CU in Uzbekistan</i><br>• <i>Keeping the Low-Price Promise in a Doubly Landlocked Market: Daiso\u2019s Entry Strategy for Uzbekistan</i><br><br>Congratulations to all the students on their work.",
+  short:"Presented a paper and advised two student teams that won Excellence Awards, 2026 Korean Association of Glocal Culture Studies Conference.",
+  pics:[["images/news-kagcs2026-zoom1.jpg","Presenting at the 2026 Korean Association of Glocal Culture Studies Conference (online, Zoom)"],["images/news-kagcs2026-zoom2.jpg","Student team presenting Daiso\u2019s entry strategy for Uzbekistan (Zoom)"]],
+  pics2:[["images/award-kagcs2026-cu.jpg","Excellence Award certificate: “Bringing the Korean Convenience Store to Tashkent: A Master Franchise Entry Strategy for CU in Uzbekistan”"],["images/award-kagcs2026-daiso.jpg","Excellence Award certificate: “Keeping the Low-Price Promise in a Doubly Landlocked Market: Daiso\u2019s Entry Strategy for Uzbekistan”"]]},
+ {d:"Nov 2026",k:"Event",
   x:"Chaired two sessions at the 2026 KSMS International Conference, held at Samsung Hall, Yonsei University, on 21 November 2026. This year's theme was “Reshaping Marketing: Bridging Humanity and AI for a Sustainable Future.”<br><br><b>Session 1.5 | Generative AI and the Future of Marketing Competence: Consumers, Practitioners, and the Classroom</b><br>Co-chaired with Dr. Min Jung Cho (The Hong Kong Polytechnic University). Five papers covered AI-generated fashion narratives, AI involvement in healthcare service failures, virtual versus human influencers, agentic AI in luxury brand experiences, and MUSINSA's entry into the Chinese market.<br><br><b>Session 2.6 | 2026 KNU–KSMS Joint Symposium II: AI and Business Innovation</b><br>Researchers from Kyungpook National University presented five studies on generative AI and marketer creativity, live-streaming commerce, geospatial indicators for market area screening, human–AI collaboration, and supervisor AI shaming.<br><br>Many thanks to all the presenters and to Dr. Cho for co-chairing Session 1.5.",
   short:"Session Chair, Sessions 1.5 and 2.6, 2026 KSMS International Conference, Yonsei University.",
   pics:[["images/news-ksms2026-s15.jpg","Chairing Session 1.5, 2026 KSMS International Conference"],

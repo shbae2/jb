@@ -36,7 +36,7 @@ const pics = list => list.length===1 ? single(list[0]) : `<div class="pic-row">$
 const single = g => `<button class="zoom one" data-src="${g[0]}" data-cap="${g[1]}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"></button>`;
 $("#awards").innerHTML = awards.map(a=>`<div class="aw"><div class="yr">${a[0]}</div><div>${a[1]}<div class="org">${a[2]}</div>${a[3]?pics(a[3]):""}</div></div>`).join("");
 const gallery = imgs => `<div class="gallery">${imgs.map((g,i)=>`<button class="g g${i}" data-src="${g[0]}" data-cap="${g[1]}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"></button>`).join("")}</div>`;
-$("#newsList").innerHTML = news.map(n=>`<div class="news-item"><div class="d">${n.d}</div><div><div class="k">${n.k}${n.isNew?'<span class="new">NEW</span>':''}</div>${n.x}${n.imgs?gallery(n.imgs):""}${n.img?single(n.img):""}${n.pics?pics(n.pics):""}</div></div>`).join("");
+$("#newsList").innerHTML = news.map(n=>`<div class="news-item"><div class="d">${n.d}</div><div><div class="k">${n.k}${n.isNew?'<span class="new">NEW</span>':''}</div>${n.x}${n.imgs?gallery(n.imgs):""}${n.img?single(n.img):""}${n.pics?pics(n.pics):""}${n.pics2?pics(n.pics2):""}</div></div>`).join("");
 document.querySelectorAll(".gallery .g, .zoom").forEach(b=>b.onclick=()=>{ $("#lbImg").src=b.dataset.src; $("#lbCap").innerHTML=b.dataset.cap; $("#lightbox").classList.add("on"); });
 $("#lightbox").onclick=()=>$("#lightbox").classList.remove("on");
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") $("#lightbox").classList.remove("on"); });
